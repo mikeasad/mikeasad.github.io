@@ -80,6 +80,19 @@ h3 a{text-decoration:none}.rows article:has(a){position:relative}.rows h3 a::aft
 .next{border-top:1px solid var(--line);margin-top:20px;padding-top:26px}.next a{font-size:21px;font-weight:600}
 @media(max-width:620px){nav.top{position:static}.vis text{font-size:30px}.fx{grid-template-columns:minmax(0,1fr);gap:12px}.bars>div{grid-template-columns:minmax(0,1fr) 48px}.bars span{grid-column:1/-1}.ppl{grid-template-columns:72px repeat(10,minmax(0,1fr));gap:14px 4px}.areas{gap:18px}.merge{gap:10px 18px}}
 @media(min-width:621px){html{scroll-padding-top:40px}}
+.flow{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.flow li{position:relative;padding:34px 28px 0 0}
+.flow li::before{content:"";position:absolute;z-index:1;left:0;top:0;width:15px;height:15px;border-radius:50%;background:var(--ink)}
+.flow li:last-child::before{background:var(--red)}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:23px;right:9px;top:7px;height:1px;background:var(--ink)}
+.flow li:not(:last-child) .when::after{content:"";position:absolute;right:9px;top:3px;width:8px;height:8px;border:solid var(--ink);border-width:1px 1px 0 0;transform:rotate(45deg)}
+.when{font-size:15px;color:var(--soft)}.flow h3{font-size:21px;margin:4px 0 12px}.flow b{font-weight:600}.flow p{font-size:16px;line-height:1.5}.flow .did{color:var(--soft);margin-top:10px}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 48px;margin:56px 0 0;border-top:1px solid var(--line);padding-top:22px}.kit dt{font-size:15px;color:var(--soft)}.kit dd{margin:2px 0 0}
+.ways{display:flex;flex-wrap:wrap;gap:0 40px}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}.flow li{padding:0 0 38px 38px}.flow li:last-child{padding-bottom:0}.flow li::before{top:5px}
+.flow li:not(:last-child)::after{left:7px;right:auto;top:28px;bottom:3px;width:1px;height:auto}
+.flow li:not(:last-child) .when::after{right:auto;left:3px;top:auto;bottom:3px;transform:rotate(135deg)}}
+@media(max-width:620px){.kit{grid-template-columns:minmax(0,1fr)}.ways .link{margin-top:10px}.ways{margin-top:12px}}
 </style></head><body>
 
 <nav class="top" aria-label="Menu"><div><a href="#home">Michael Muhammad Asad</a><a href="#work">Work</a><a href="#ai">AI</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
@@ -140,18 +153,19 @@ h3 a{text-decoration:none}.rows article:has(a){position:relative}.rows h3 a::aft
 <section class="band" id="about"><div class="in">
 <h2>About</h2>
 <p class="lead">I like the whole chain: analysing a problem, advising on it, then helping to decide.</p>
-<div class="rows">
-<article><h3>Senior Research Executive, NielsenIQ</h3><p>Nov 2026 to now, Jakarta</p></article>
-<article><h3>MSc Operational Research, University of Edinburgh</h3><p>Sep 2025 to Aug 2026, Distinction</p></article>
-<article><h3>Research Executive, NielsenIQ</h3><p>Jul 2021 to Aug 2025, Jakarta</p></article>
-<article><h3>BSc Mathematics, Bandung Institute of Technology (ITB)</h3><p>Aug 2017 to Jul 2021</p></article>
-<article><h3>Tools and languages</h3><p>Excel, PowerPoint, SQL, R, Python. Bahasa Indonesia (native), English (IELTS 8.0).</p></article>
-</div></div></section>
+<ol class="flow">
+<li><span class="when">2017 to 2021</span><h3>Learn the maths</h3><p><b>BSc Mathematics</b><br>Bandung Institute of Technology (ITB)</p><p class="did">Led about 30 people in the maths student association.</p></li>
+<li><span class="when">2021 to 2025</span><h3>Work with clients</h3><p><b>Research Executive</b><br>NielsenIQ, Jakarta</p><p class="did">Pricing, market entry and brand studies.</p></li>
+<li><span class="when">2025 to 2026</span><h3>Study how to decide</h3><p><b>MSc Operational Research</b><br>University of Edinburgh, Distinction</p><p class="did">Planning models for limited budgets and uncertain demand.</p></li>
+<li><span class="when">Nov 2026 to now</span><h3>Lead the work</h3><p><b>Senior Research Executive</b><br>NielsenIQ, Jakarta</p><p class="did">Leading a team of 3 junior researchers.</p></li>
+</ol>
+<dl class="kit"><div><dt>Tools</dt><dd>Excel, PowerPoint, SQL, R, Python</dd></div><div><dt>Languages</dt><dd>Bahasa Indonesia (native), English (IELTS 8.0)</dd></div></dl>
+</div></section>
 
 <footer class="band" id="contact"><div class="in">
 <h2>Let's talk</h2>
-<p class="lead">I'm interested in commercial strategy, category, strategy and planning, and consumer insights roles in Jakarta.</p>
-<a class="link" href="https://www.linkedin.com/in/MichaelMAsad">linkedin.com/in/MichaelMAsad</a>
+<p class="lead">I'm interested in strategy, planning and commercial roles in Jakarta.</p>
+<div class="ways"><a class="link" href="mailto:mikeasad@gmail.com">mikeasad@gmail.com</a><a class="link" href="https://www.linkedin.com/in/MichaelMAsad">linkedin.com/in/MichaelMAsad</a></div>
 <p class="small">I made this website with Claude.</p>
 </div></footer>
 
