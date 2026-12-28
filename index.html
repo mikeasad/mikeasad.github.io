@@ -16,7 +16,6 @@
 html{scroll-behavior:smooth;scroll-padding-top:44px;background:#fff}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk","Segoe UI",Arial,sans-serif;overflow-x:clip}
 .band{padding:0 20px}.in{max-width:640px;margin:auto;padding:32px 0}
-main>.band:not(.hero)>.in{border-top:1px solid var(--line)}
 h1,h2{font-weight:600;line-height:1.1;letter-spacing:-.025em;margin:0;text-wrap:balance}
 h1{font-size:clamp(28px,5vw,38px)}h2{font-size:24px}
 h3{font-size:17px;line-height:1.35;font-weight:600;margin:0}
@@ -48,7 +47,7 @@ input::-moz-range-thumb{width:26px;height:26px;border:0;border-radius:50%;backgr
 .rows p{color:var(--soft)}
 /* agent */
 .copy button{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;cursor:pointer}
-footer .small{margin-top:20px}
+#contact .small{margin-top:20px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 nav.top{position:sticky;top:0;z-index:2;background:#fff;padding:2px 20px;border-bottom:1px solid var(--line)}nav.top>div{max-width:640px;margin:auto;display:flex;gap:clamp(13px,4vw,24px);font-size:15px;white-space:nowrap}
@@ -100,7 +99,7 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}[open]>
 .grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin-top:14px}.grid i{aspect-ratio:1;background:#e6e6e6;transition:background .4s}.grid .x{background:var(--red)}
 .line{display:block;width:100%;height:auto;margin-top:12px}
 .map{display:block;width:100%;max-width:330px;height:auto;margin:14px auto 0}.map .land{fill:#ececec}.map line{stroke:#b5b5b5;stroke-width:1}.map .w{fill:var(--red);stroke:#fff;stroke-width:1.2;transform-box:fill-box;transform-origin:center;transition:transform .5s,opacity .4s}.map .p{fill:#3c3c3c}.map .e{fill:#8f8f8f;transition:opacity .5s}
-.map .new{opacity:0;transform:scale(.2)}.map .e,.map .ln2{opacity:0}.map .ln1,.map .ln2{transition:opacity .4s}.map.u .new{opacity:1;transform:none}.map.u .ln2{opacity:1}.map.u .ln1{opacity:0}.map.u .e{opacity:1;animation:maybe 2.4s .5s infinite alternate ease-in-out}@keyframes maybe{to{opacity:.35}}
+.map .off{opacity:0!important;transform:scale(.2)}.map .no{display:none}.yr{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.yr label{margin:0;font-size:20px;font-variant-numeric:tabular-nums}.yr .reset{min-height:44px;min-width:84px;padding:0 16px;border:1px solid #bdbdbd;border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}.map{margin-top:6px}.yr{margin-bottom:-6px}.ends{display:flex;justify-content:space-between;margin-top:-12px;padding:0 9px;font-size:14px;color:var(--soft)}.map .e,.map .ln2{opacity:0}.map .ln1,.map .ln2{transition:opacity .4s}.map.u .ln2{opacity:1}.map.u .ln1{opacity:0}.map.u .e{opacity:1;animation:maybe 2.4s .5s infinite alternate ease-in-out}@keyframes maybe{to{opacity:.35}}
 .city{max-width:420px}.city circle{fill:#fff;stroke:#9a9a9a;stroke-width:1.2;transition:fill .5s,stroke .5s}.city .b{fill:var(--red);stroke:var(--red)}.city text{font:500 12px "Hanken Grotesk",Arial,sans-serif;text-anchor:middle;fill:#666}.city .big{font-size:22px;font-weight:700;fill:var(--ink)}.city .van{opacity:0;transition:opacity .4s}.city.u .van{opacity:1}.key .kb{background:var(--red);border-color:var(--red)}.key.rd i{border-radius:50%}.key.rd .kv{width:15px;height:9px;border:0;border-radius:2px;background:var(--ink)}
 .key .kw{background:var(--red);border:0;border-radius:0;clip-path:polygon(0 40%,50% 0,100% 40%,100% 100%,0 100%)}.key .kp{background:#3c3c3c;border:0;border-radius:50%}.key .kp.e{background:#a0a0a0}
 .gantt{margin-top:14px;--n:52px}.marks{position:relative;height:20px;margin-left:var(--n);font-size:13px;color:var(--red);font-weight:600}.marks span{position:absolute;white-space:nowrap;transform:translateX(-4px)}
@@ -130,26 +129,40 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}[open]>
 .paper{width:210px;height:198px;margin:6px auto 0;padding:14px 16px;border:1px solid #cfcfcf;box-shadow:0 6px 18px rgba(0,0,0,.07);font-size:12px;line-height:1.3}.paper b{display:block;font-size:13px}.paper i{display:block;height:5px;width:var(--w);margin-top:6px;background:#dcdcdc}.paper em{display:table;font-style:normal;font-weight:600;margin-top:11px;padding:0 4px;margin-left:-4px;background:#fbd3cc}
 .st.on .paper i{animation:grow .5s both}.st.on .paper>*{animation-delay:calc(var(--n)*.22s)!important}.done{text-align:center;font-weight:600;margin-top:10px}.st.on .done{animation-delay:2.6s}
 .key1{margin-top:16px;padding-left:12px;border-left:3px solid var(--red)}.key1 span{display:block;font-size:14px;color:var(--soft)}.key1 b{display:block;font-size:20px;font-weight:650;line-height:1.3;letter-spacing:-.01em}
+.hero .in{padding-top:clamp(24px,6vh,80px)}.page h1{font-size:28px}
+nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.fh{font-size:16px;letter-spacing:0;margin-top:22px}.feat{position:relative;display:grid;gap:1px;margin-top:10px;padding:12px 150px 12px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none}.feat:hover{border-color:var(--ink)}.feat b{font-size:18px;font-weight:600;line-height:1.3}.go2{margin-top:3px;font-size:15px;color:var(--red);font-weight:600}
+.packs{position:absolute;right:16px;top:50%;display:flex;gap:4px;transform:translateY(-50%)}.packs svg{width:36px;height:auto}.packs .bike{width:92px;margin-right:12px}@media(max-width:360px){.feat{padding-right:104px}.packs svg:nth-child(3){display:none}.packs .bike{width:76px;margin:0}}
+.key .kg{background:var(--plum);border-color:var(--plum)}.key .kl{background:var(--rose);border-color:var(--rose)}.key .kk{background:#4a4a4a;border-color:#4a4a4a}.ppl,.shr,.fun{display:block;width:100%;max-width:440px;margin:16px auto 0}:is(.ppl,.shr,.fun) .m{fill:var(--red)}:is(.ppl,.shr,.fun) .o{fill:#dcdcdc}.shr .k{fill:#4a4a4a}:is(.shr,.fun) text{font:500 14px "Hanken Grotesk",Arial,sans-serif;fill:var(--ink)}.shr .v{font-weight:700}.fun .w{font-weight:700;fill:#fff}.shr rect{transform-origin:68px 0;animation:gx .6s both}.fun rect{transform-origin:202px 0;animation:gx .6s both}@keyframes gx{from{transform:scaleX(0)}}
 .go{width:100%;max-width:400px;background:#fff;font:inherit;font-weight:600;cursor:pointer;color:inherit}
 </style></head><body>
 
 <nav class="top" aria-label="Menu"><div><a href="#home">Michael Asad</a><a href="#work">Projects</a><a href="#ai">AI</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
 <main id="home">
 <header class="band hero"><div class="in">
-<h1>I help companies understand their markets and plan their growth strategy.</h1>
-<p class="lead">Senior Research Executive at NielsenIQ, Jakarta. Over 4 years of client experience and an MSc with Distinction from the University of Edinburgh.</p>
-<div class="ways"><a class="btn dark" href="#contact">Contact me</a><a class="btn" href="#work">View projects</a></div>
+<h1 tabindex="-1">I help companies understand their markets and plan their growth strategy.</h1>
+<p class="lead">Senior Research Executive at NielsenIQ, Jakarta. MSc with Distinction, University of Edinburgh.</p>
+<h2 class="fh">Try it yourself</h2>
+<a class="feat" href="#pricing"><span class="small">Market</span><b>Pricing a new food product</b><span class="go2">Find the best price</span>
+<span class="packs" aria-hidden="true"><svg viewBox="0 6 120 143" style="color:var(--rose)"><use href="#pack"/></svg><svg viewBox="0 6 120 143" style="color:var(--red)"><use href="#pack"/></svg><svg viewBox="0 6 120 143" style="color:var(--plum)"><use href="#pack"/></svg></span></a>
+<a class="feat" href="#market-size"><span class="small">Market</span><b>Sizing a market and its competition</b><span class="go2">Find the opportunity</span>
+<span class="packs" aria-hidden="true"><svg class="bike" viewBox="0 0 96 64"><rect x="4" y="36" width="17" height="26" fill="#8a8a8a"/><rect x="28" y="28" width="17" height="34" fill="#8a8a8a"/><rect x="52" y="18" width="17" height="44" fill="#8a8a8a"/><rect x="76" y="6" width="17" height="56" fill="var(--red)"/></svg></span></a>
+<a class="feat" href="#warehouses"><span class="small">Operations</span><b>Planning warehouses for uncertain demand</b><span class="go2">Test the demand</span>
+<span class="packs" aria-hidden="true"><svg class="bike" viewBox="0 0 110 68"><path fill="var(--red)" d="M4 26L55 3L106 26V66H92V36H18V66H4Z"/><path fill="#8a8a8a" d="M26 52H44V66H26ZM46 52H64V66H46ZM66 52H84V66H66ZM36 37H54V50H36ZM56 37H74V50H56Z"/></svg></span></a>
+<div class="ways"><a class="btn dark" href="#work">View projects</a><a class="btn" href="#contact">Contact me</a></div>
 </div></header>
+</main>
 
-<section class="band"><div class="in">
-<h2>Selected projects</h2>
+<article class="page" id="p-projects" hidden><section class="band"><div class="in">
+<h1 tabindex="-1">Selected projects</h1>
 <div class="tabs" role="tablist" aria-label="Projects"><button type="button" role="tab" id="t-work" aria-controls="work" aria-selected="true">NielsenIQ</button><button type="button" role="tab" id="t-projects" aria-controls="projects" aria-selected="false" tabindex="-1">Master's</button></div>
 <div role="tabpanel" id="work" aria-labelledby="t-work"><div class="rows">
 <article><h3><a href="#pricing">Pricing a new food product</a></h3></article>
 <article><h3><a href="#market-entry">Entering a new regional market</a></h3></article>
 <article><h3><a href="#brand-growth">Finding where a brand loses buyers</a></h3></article>
 </div>
-<details><summary>Other projects (3)</summary><div class="rows">
+<details><summary>Other projects (4)</summary><div class="rows">
+<article><h3><a href="#market-size">Sizing a market and its competition</a></h3></article>
 <article><h3><a href="#satisfaction">Explaining drops in customer satisfaction</a></h3></article>
 <article><h3><a href="#faster-reporting">Cutting reporting time from 3 days to 1</a></h3></article>
 <article><h3><a href="#client-dashboard">Building a self-service client dashboard</a></h3></article>
@@ -162,15 +175,10 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}[open]>
 <details><summary>Other project (1)</summary><div class="rows">
 <article><h3><a href="#delayed-projects">Recovering delayed projects on a budget</a></h3></article>
 </div></details></div>
-</div></section>
+</div></section></article>
 
-<section class="band"><div class="in">
-<h2>How I use AI</h2>
-<div class="rows"><article><h3><a href="#ai">An AI assistant for my job search</a></h3></article></div>
-</div></section>
-
-<section class="band" id="about"><div class="in">
-<h2>About</h2>
+<article class="page" id="about" hidden><section class="band"><div class="in">
+<h1 tabindex="-1">About</h1>
 <p class="lead">I combine commercial insight with optimisation to help businesses make better decisions.</p>
 <ol class="flow">
 <li><span class="when">2017 to 2021</span><h3>Analytical foundation</h3><p><b>BSc Mathematics</b>, Bandung Institute of Technology (ITB)</p><p class="did">Honourable Mention in the international Mathematical Contest in Modeling.</p></li>
@@ -179,17 +187,15 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}[open]>
 <li><span class="when">Nov 2026 to now</span><h3>Client strategy and mentoring</h3><p><b>Senior Research Executive</b>, NielsenIQ, Jakarta</p><p class="did">Client discussions, strategy recommendations and mentoring of junior researchers.</p></li>
 </ol>
 <dl class="kit"><div><dt>Tools</dt><dd>Excel, PowerPoint, SQL, R, Python</dd></div><div><dt>Languages</dt><dd>Bahasa Indonesia (native), English (IELTS 8.0)</dd></div></dl>
-</div></section>
+</div></section></article>
 
-<footer class="band" id="contact"><div class="in">
-<h2>Contact</h2>
+<article class="page" id="contact" hidden><section class="band"><div class="in">
+<h1 tabindex="-1">Contact</h1>
 <p class="lead">Open to strategy, operations and commercial roles in Jakarta.</p>
 <div class="ways"><a class="btn dark" href="mailto:mikeasad@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/MichaelMAsad">LinkedIn</a></div>
 <div class="copy"><span id="mail">mikeasad@gmail.com</span><button id="copy" type="button" aria-live="polite">Copy</button></div>
 <p class="small">Website built with Claude.</p>
-</div></footer>
-
-</main>
+</div></section></article>
 
 <article class="proj" id="pricing" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
@@ -259,6 +265,7 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}[open]>
 <section class="r"><h3>Challenge</h3><p>A well-known brand can still lose buyers. Low trial and low repeat purchase need different responses.</p></section>
 <section class="r"><h3>Approach</h3><p>I analysed repeated survey waves to identify where trial and repeat purchase declined.</p></section>
 <section class="r"><h3>Recommendation</h3><p>City-specific product bundles to raise trial, and a new advertising direction. I presented both to the client.</p></section>
+<section class="r"><h3>Why bundles</h3><p>Buyers usually pick only one item, so they rarely try another variant. A bundle lets them try more in one purchase, which gives them more chances to find one they will buy regularly.</p></section>
 </div>
 <div class="next"><p class="small">Next project</p><a href="#satisfaction">Explaining drops in customer satisfaction</a></div>
 </div></div></article>
@@ -335,12 +342,15 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}[open]>
 <p class="key1"><span>Finding</span><b>Resilience takes 12 warehouses instead of 7, at 21% more cost</b></p>
 <dl class="fx"><div><dt>My role</dt><dd>Model development, with the group</dd></div><div><dt>Method</dt><dd>Optimisation under uncertainty</dd></div><div><dt>Date</dt><dd>Jan to Feb 2026, MSc group project</dd></div></dl>
 <section class="sim">
-<h2>How many warehouses are needed?</h2>
+<h2>How does the network grow over 10 years?</h2>
 <div class="opts" role="group" aria-label="Demand"><button type="button" data-v="0" aria-pressed="true">Set demand</button><button type="button" data-v="1" aria-pressed="false">Uncertain demand</button></div>
+<div class="yr"><label for="yr">Year&nbsp;<output id="yo">1</output></label><button type="button" class="reset">Play</button></div>
+<input type="range" id="yr" min="1" max="10" step="1" value="1">
+<div class="ends" aria-hidden="true"><span>1</span><span>10</span></div>
 <svg class="map" viewBox="6 0 310 373" role="img" aria-label="Map of Scotland with warehouses and demand"><path class="land" d="M281.0 260.3L279.5 261.0L272.3 270.6L268.6 274.3L266.7 275.1L266.3 276.1L270.0 284.1L272.5 290.5L272.0 292.1L265.0 298.1L262.0 299.5L258.6 300.5L255.5 303.5L249.1 313.9L240.8 321.4L236.4 326.4L234.0 327.3L231.6 330.0L229.6 334.7L212.5 334.5L206.9 336.0L201.7 340.8L198.7 342.3L195.6 342.8L192.8 345.2L190.1 348.5L187.2 350.6L181.5 350.1L178.8 350.8L176.8 348.9L175.1 345.7L172.9 344.8L170.5 345.8L165.4 350.1L160.2 352.6L153.9 349.9L145.7 344.9L144.0 346.7L142.2 351.4L141.2 358.7L135.3 352.4L130.3 343.9L128.6 338.6L128.5 332.6L131.2 330.3L134.2 332.4L138.5 318.2L147.3 299.7L150.3 294.3L152.5 287.2L152.1 282.6L150.2 278.7L142.1 269.8L142.2 262.6L143.1 254.5L145.3 249.6L146.2 248.6L157.0 248.8L152.8 246.2L144.4 238.9L144.5 236.2L146.5 229.4L145.6 230.1L143.8 233.3L140.4 240.9L138.3 242.7L132.4 244.5L131.3 248.2L130.4 249.2L127.4 249.6L126.5 253.1L125.8 253.4L125.0 249.6L124.9 243.3L126.1 237.6L128.3 233.1L137.0 222.8L132.8 226.0L123.2 235.4L118.3 241.7L117.0 243.8L116.6 245.5L116.7 247.6L118.8 258.5L118.2 263.6L110.0 297.1L108.4 300.4L107.0 302.2L105.6 302.6L101.6 302.0L99.7 299.4L99.8 296.6L100.5 292.3L103.9 276.5L105.4 272.0L107.6 267.9L112.5 260.7L112.4 260.3L109.1 261.7L107.8 261.2L106.8 259.8L107.4 238.5L110.0 231.5L111.0 221.3L113.3 212.6L115.9 206.2L117.9 198.1L120.9 194.4L121.8 188.9L125.1 182.9L127.8 176.7L126.4 177.3L109.6 193.6L105.3 196.5L99.5 195.8L95.1 193.9L91.6 190.1L90.1 182.6L85.8 182.5L82.1 181.2L82.1 180.2L86.9 176.1L94.5 174.8L101.6 168.3L95.2 163.9L95.8 162.5L101.3 158.8L108.3 146.4L109.7 134.9L106.4 129.5L105.2 126.0L98.5 122.0L97.3 117.0L98.1 114.2L100.3 111.4L103.6 109.3L108.8 107.2L104.1 105.1L102.3 102.5L101.0 98.7L100.9 96.5L103.3 86.9L104.7 82.9L107.5 77.8L120.0 78.1L121.4 75.8L122.9 75.8L129.3 77.8L128.3 75.6L117.8 63.5L116.9 61.2L119.9 54.7L120.1 51.8L119.7 48.7L120.5 46.4L123.8 45.2L134.0 45.3L136.5 44.2L135.3 41.1L133.0 37.0L132.5 33.5L133.1 30.5L133.2 24.3L133.7 21.6L136.1 17.5L138.0 16.3L140.5 15.6L146.1 16.9L148.2 18.6L150.6 22.5L152.4 22.2L159.3 17.9L161.4 17.3L164.2 22.2L176.1 18.3L192.0 16.6L201.5 14.0L211.6 13.1L221.0 10.2L230.9 11.5L231.3 13.2L230.7 15.5L228.2 22.0L228.6 29.2L228.0 31.4L226.9 34.1L223.2 39.1L213.6 46.3L196.0 62.8L185.7 71.0L184.2 74.9L183.5 80.4L189.7 81.5L192.1 83.3L190.6 86.1L181.4 95.8L178.7 104.5L185.7 104.2L191.5 102.5L203.1 97.1L214.0 93.0L219.3 92.9L229.4 96.1L231.8 96.2L236.1 94.7L240.4 94.4L270.0 95.4L278.2 93.5L283.7 95.8L288.2 101.5L292.5 111.9L292.4 113.6L289.8 118.4L285.0 124.4L280.8 132.6L279.6 137.0L278.8 141.9L277.5 146.3L269.2 167.4L261.2 179.1L257.6 187.3L253.2 193.9L248.9 198.1L244.4 200.9L231.2 203.8L227.5 205.9L223.1 209.6L218.5 211.4L223.9 211.1L229.3 209.1L239.0 208.4L250.3 215.4L249.2 221.1L244.7 225.6L234.5 226.3L224.9 236.3L220.6 239.4L216.0 240.9L210.3 240.5L199.9 237.8L195.4 235.0L199.5 239.6L204.1 242.0L231.1 247.6L232.8 247.0L241.4 241.0L252.9 241.0L274.7 251.9L281.0 260.3ZM59.2 191.9L56.4 192.4L56.2 191.1L61.0 185.2L64.1 184.2L65.2 184.8L62.9 188.2L59.2 191.9ZM131.8 291.9L125.7 291.9L123.5 291.2L120.8 289.0L117.9 276.9L118.9 272.7L120.2 270.6L121.5 269.0L124.7 268.3L127.9 270.6L129.1 272.7L131.8 280.9L132.3 287.9L131.8 291.9ZM99.3 213.1L80.0 218.0L73.4 217.5L72.8 215.1L74.1 213.5L79.6 212.0L81.8 200.2L73.5 194.8L73.1 193.2L73.8 190.7L74.7 189.5L79.8 186.8L81.9 186.2L83.6 186.5L87.1 189.7L91.1 196.3L96.5 197.4L100.1 200.2L99.3 213.1ZM82.3 249.5L84.1 260.8L85.8 267.8L85.9 270.2L84.3 273.5L76.3 277.9L73.8 277.9L73.7 276.9L75.5 272.4L74.0 267.3L74.7 263.4L74.0 262.7L72.4 263.2L66.7 269.4L64.8 270.0L64.6 268.7L66.0 263.7L66.2 260.2L67.0 258.1L68.6 256.2L70.4 254.7L71.9 254.5L73.5 256.0L78.1 251.8L82.3 249.5ZM90.0 259.7L89.0 260.6L86.5 260.4L85.6 258.9L85.1 256.8L85.1 252.8L86.6 249.9L92.8 245.6L90.0 244.0L89.9 243.0L91.5 239.4L98.2 233.8L100.0 232.8L101.8 232.9L98.3 242.9L90.0 259.7ZM79.0 35.4L72.8 50.7L70.4 51.1L68.3 55.0L61.8 59.2L67.5 59.3L69.1 60.7L69.1 63.7L68.0 65.5L60.6 72.5L55.5 75.2L50.1 82.5L47.3 82.6L44.6 87.3L42.3 89.4L41.1 89.4L39.6 88.3L36.2 83.7L42.4 79.2L42.9 76.7L47.2 74.1L46.8 73.3L40.1 69.6L37.5 67.1L37.7 65.8L40.9 62.9L39.4 62.5L38.4 61.0L36.5 60.4L36.0 59.0L35.6 55.2L36.1 51.3L38.1 49.6L38.9 47.8L39.7 47.2L42.7 48.2L45.7 51.3L49.3 50.1L53.5 50.7L53.5 50.0L50.5 42.4L51.0 40.8L52.7 39.1L62.3 33.6L74.2 24.5L77.1 23.1L77.9 24.4L79.2 29.1L79.0 35.4ZM75.1 158.5L73.6 159.6L71.8 159.4L70.0 157.9L67.6 153.8L73.0 150.9L75.1 152.6L75.9 154.5L76.0 156.7L75.1 158.5ZM81.6 110.9L81.5 114.8L80.6 119.4L81.7 124.2L82.0 127.7L84.0 128.8L85.3 130.4L94.3 132.2L102.8 131.7L104.4 133.1L104.6 135.4L103.2 137.9L98.4 142.5L92.7 149.8L91.0 151.4L89.2 151.4L87.8 150.8L86.9 137.7L80.7 139.3L75.7 139.1L73.0 137.5L71.0 134.5L67.2 126.5L55.9 123.4L52.7 119.1L51.8 116.4L52.2 115.0L54.5 111.7L57.5 112.9L59.3 112.2L60.4 110.7L60.4 109.5L58.8 106.7L58.7 105.8L70.3 102.3L71.3 96.7L73.8 96.2L76.6 98.1L80.5 103.9L81.6 110.9ZM30.3 95.3L35.8 100.2L31.4 108.4L24.7 108.4L15.4 102.4L15.3 101.2L16.1 99.4L17.5 97.9L19.0 97.6L21.3 98.6L24.5 97.0L27.1 97.5L30.3 95.3ZM28.2 145.2L26.1 145.7L23.5 145.2L21.8 143.9L20.1 138.5L19.8 135.2L20.6 129.1L20.4 121.8L25.9 121.6L27.3 122.6L28.3 144.2L28.2 145.2ZM20.1 158.4L15.8 159.6L14.3 158.9L14.0 157.8L15.0 154.8L18.2 153.7L20.6 155.3L21.0 156.8L20.1 158.4Z"/><g></g></svg>
 <p class="key"><i class="kw"></i>Warehouse <i class="kp"></i>Demand <i class="kp e"></i>Possible extra</p>
 <div class="res" aria-live="polite"><div class="num"></div><p></p></div>
-<p class="small">Warehouse count and cost are project results. The map is illustrative.</p>
+<p class="small">The final counts and the cost are project results. The map, demand growth and opening years are illustrative.</p>
 </section>
 <div class="rows">
 <section class="r"><h3>Challenge</h3><p>Too little capacity leaves demand unserved. Too much adds avoidable cost.</p></section>
@@ -419,6 +429,29 @@ summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}[open]>
 <div class="next"><p class="small">Next project</p><a href="#pricing">Pricing a new food product</a></div>
 </div></div></article>
 
+<article class="proj" id="market-size" hidden><div class="band"><div class="in">
+<a class="back" href="#work">NielsenIQ projects</a>
+<h1 tabindex="-1">Sizing a market and its competition</h1>
+<p class="lead">How many people use the product, and where does a brand lose them?</p>
+<dl class="fx"><div><dt>My role</dt><dd>Helped design the study, analysed the data</dd></div><div><dt>Focus</dt><dd>Incidence, conversion, retention</dd></div><div><dt>Setting</dt><dd>NielsenIQ</dd></div></dl>
+<section class="sim">
+<h2>From users to opportunity</h2>
+<div class="opts" role="group" aria-label="Steps"><button type="button" data-v="0" aria-pressed="true">Incidence</button><button type="button" data-v="1" aria-pressed="false">Competition</button><button type="button" data-v="2" aria-pressed="false">Opportunity</button></div>
+<svg class="ppl" viewBox="0 0 320 190" role="img" aria-label="100 people from the general population, 60 of them users"></svg>
+<svg class="shr" viewBox="0 0 320 190" role="img" aria-label="Share of users by brand: A 40%, B 30%, C 15%, others 15%" hidden></svg>
+<svg class="fun" viewBox="0 0 320 190" role="img" aria-label="Brand funnel. Brand C: 85% know it, 30% have tried it, 15% use it most. Brand A: 95%, 72%, 40%." hidden></svg>
+<p class="key rd"></p>
+<div class="res" aria-live="polite"><div class="num"></div><p></p></div>
+<p class="small">Illustrative figures for packaged coffee, not client data.</p>
+</section>
+<div class="rows">
+<section class="r"><h3>Challenge</h3><p>The client wanted to know the incidence: the share of the general population who use the product.</p></section>
+<section class="r"><h3>Approach</h3><p>I helped design the study. In the analysis, I looked for the problem behind the numbers, such as weak conversion or retention.</p></section>
+<section class="r"><h3>Why it matters</h3><p>Incidence shows how big the market could be. Conversion and retention show where a brand loses people.</p></section>
+</div>
+<div class="next"><p class="small">Next project</p><a href="#brand-growth">Finding where a brand loses buyers</a></div>
+</div></div></article>
+
 <article class="proj" id="ai" hidden><div class="band"><div class="in">
 <a class="back" href="#home">Home</a>
 <h1 tabindex="-1">An AI assistant for my job search</h1>
@@ -456,10 +489,12 @@ const tabs=[...document.querySelectorAll('[role=tab]')];
 const pick=t=>tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
 tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(t));
 t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[1-i];pick(n);n.focus()}})});
-const route=first=>{const id=location.hash.slice(1),p=projs.find(x=>x.id===id);
-main.hidden=!!p;projs.forEach(x=>x.hidden=x!==p);
-if(p){scrollTo({top:0,behavior:'instant'});if(!first)p.querySelector('h1').focus({preventScroll:true})}
-else if(id==='home'||!id){if(!first)scrollTo({top:0,behavior:'instant'})}else{const t=document.getElementById('t-'+id);if(t)pick(t);document.getElementById(id)?.scrollIntoView({behavior:'instant'})}};
+const pages=[main,...document.querySelectorAll('.page'),...projs],nav=[...document.querySelectorAll('nav.top a')];
+// One page shows at a time. #work and #projects both open the projects page on the right tab.
+const route=first=>{const id=location.hash.slice(1),t=document.getElementById('t-'+id);if(t)pick(t);
+const p=pages.find(x=>x.id===(t?'p-projects':id))||main,sec=t||projs.includes(p)&&p.id!=='ai'?'work':p.id;pages.forEach(x=>x.hidden=x!==p);
+nav.slice(1).forEach(a=>a.hash==='#'+sec?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(!first||p!==main){scrollTo({top:0,behavior:'instant'});if(!first)p.querySelector('h1')?.focus({preventScroll:true})}};
 addEventListener('hashchange',()=>route());route(true);
 }{
 const $=i=>document.getElementById(i),rp=n=>'Rp '+Math.round(n).toLocaleString('en-US');
@@ -519,18 +554,41 @@ const draw=()=>{const b=+on(gb)[0],m=+on(gm)[0],w=+$('#wv').value,x=i=>16+(i-1)*
 $('circle').setAttribute('cx',x(w));$('circle').setAttribute('cy',y(val(b,m,w)));$('line').setAttribute('x1',x(w));$('line').setAttribute('x2',x(w));const c=w>1?val(b,m,w)-val(b,m,w-1):0;
 say(e,M[m]+': '+val(b,m,w)+'%','Brand '+'ABC'[b]+', wave '+w+(w>1?'. '+(c?(c>0?'Up ':'Down ')+Math.abs(c)+(Math.abs(c)>1?' points':' point')+' on the previous wave.':'No change on the previous wave.'):'. First wave.'))};
 radio(gb,draw);radio(gm,draw);$('#wv').addEventListener('input',draw);return draw});
-pg('warehouses',(e,$,all)=>{// Towns: x, y, people shown, possible extra people. The first plan opens 7 sites, the second all 12.
-const T=[[173.1,255.7,3,2],[224.3,249.5,3,1],[274.6,142.2,2,1],[234.9,202.0,1,2],[174.5,114.0,1,1],[197.3,180.0,1,0],[204.5,322.6,1,1],[134.4,170.3,1,0],[156.2,294.4,1,1],[219.0,100.8,1,1],[245.6,278.6,1,1],[219.0,30.4,1,1]],BASE=[0, 1, 2, 4, 5, 6, 7];
+pg('warehouses',(e,$,all)=>{// Towns: x, y, people shown by year 10, possible extra people, year its warehouse opens, 1 if only the uncertain-demand plan opens it.
+const T=[[173.1,255.7,3,2,1,0],[224.3,249.5,3,1,1,0],[274.6,142.2,2,1,4,0],[234.9,202.0,1,2,2,1],[174.5,114.0,1,1,6,0],[197.3,180.0,1,0,9,0],[204.5,322.6,1,1,3,0],[134.4,170.3,1,0,7,0],[156.2,294.4,1,1,5,1],[219.0,100.8,1,1,7,1],[245.6,278.6,1,1,4,1],[219.0,30.4,1,1,8,1]],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Uncertain demand only, in places with no warehouse of their own: x, y, people, year it appears.
+const F=[[231,146,1,2],[140,204,2,3],[124,104,1,5],[152,334,2,6],[151,38,1,8]];
 const near=(t,ids)=>ids.reduce((a,b)=>Math.hypot(T[b][0]-t[0],T[b][1]-t[1])<Math.hypot(T[a][0]-t[0],T[a][1]-t[1])?b:a);
 const man=(x,y,c)=>'<path class="'+c+'" d="M'+x+' '+y+'m-2.6 0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0-5.2 0M'+(x-4.4)+' '+(y+9.6)+'v-2.4q0-3.4 4.4-3.4t4.4 3.4v2.4z"/>';
-$('.map g').innerHTML=T.map(t=>{const w=T[near(t,BASE)];return'<line class="ln1" x1="'+(t[0]+12)+'" y1="'+t[1]+'" x2="'+w[0]+'" y2="'+w[1]+'"/>'}).join('')+T.map(([x,y,n,u],i)=>Array.from({length:n+u},(_,k)=>man(x+12+k%3*9.6,y-5+Math.floor(k/3)*13,k<n?'p':'e')).join('')).join('')+T.map(([x,y],i)=>'<path class="w'+(BASE.includes(i)?'':' new')+'" d="M'+(x-7)+' '+(y+6)+'v-9l7-5l7 5v9z"/>').join('');
-const draw=()=>{const u=on($('.opts'))[0]==='1';$('.map').classList.toggle('u',u);say(e,u?'12 warehouses':'7 warehouses',u?'Ready for high demand, at 21% more cost.':'Enough when demand is known in advance.')};radio($('.opts'),draw);return draw});
+$('.map g').innerHTML=T.map(t=>'<line class="lk" x1="'+(t[0]+12)+'" y1="'+t[1]+'"/>').join('')+F.map(t=>'<line class="fk" x1="'+t[0]+'" y1="'+t[1]+'"/>').join('')+F.map(([x,y,n])=>Array.from({length:n},(_,k)=>man(x+k*9.6,y-5,'e f')).join('')).join('')+T.map(([x,y,n,u])=>Array.from({length:n+u},(_,k)=>man(x+12+k%3*9.6,y-5+Math.floor(k/3)*13,k<n?'p':'e')).join('')).join('')+T.map(([x,y])=>'<path class="w off" d="M'+(x-7)+' '+(y+6)+'v-9l7-5l7 5v9z"/>').join('');
+const FM=all('.map .f'),FL=all('.map .fk'),fy=F.flatMap(t=>Array(t[2]).fill(t[3])),M=all('.map .p,.map .e:not(.f)'),L=all('.map .lk'),W=all('.map .w'),Y=$('#yr'),R=$('.reset');
+// People arrive over time: the first in each town in year 1, the next every 3 years. Extra demand starts in year 3.
+const from=T.flatMap(t=>Array.from({length:t[2]+t[3]},(_,k)=>k<t[2]?1+k*3:3+(k-t[2])*4));
+const draw=()=>{const u=on($('.opts'))[0]==='1',y=+Y.value,open=T.map((t,i)=>i).filter(i=>T[i][4]<=y&&(u||!T[i][5])),c=open.length;
+$('.map').classList.toggle('u',u);$('#yo').textContent=y;W.forEach((x,i)=>x.classList.toggle('off',!open.includes(i)));M.forEach((x,i)=>x.classList.toggle('no',from[i]>y));
+L.forEach((x,i)=>{const n=T[near(T[i],open)];x.setAttribute('x2',n[0]);x.setAttribute('y2',n[1])});
+FM.forEach((x,i)=>x.classList.toggle('no',!u||fy[i]>y));FL.forEach((x,i)=>{const n=T[near(F[i],open)];x.classList.toggle('no',!u||F[i][3]>y);x.setAttribute('x2',n[0]);x.setAttribute('y2',n[1])});
+say(e,c+' warehouses',y<10?'Open by year '+y+'.':u?'Ready for high demand, at 21% more cost.':'Enough when demand is known in advance.')};
+const stop=()=>{clearTimeout(aiT);R.textContent='Play'},step=()=>{if(+Y.value>=10)return stop();aiT=setTimeout(()=>{Y.value=+Y.value+1;draw();step()},750)};
+const play=()=>{stop();Y.value=still?10:1;draw();if(!still){R.textContent='Pause';step()}};
+Y.addEventListener('input',()=>{stop();draw()});R.hidden=still;R.addEventListener('click',()=>{if(R.textContent==='Pause')return stop();if(+Y.value>=10)return play();R.textContent='Pause';step()});
+radio($('.opts'),play);return play});
 pg('cycle-scheme',(e,$,all)=>{// Stations: x, y, runs empty when bikes are not moved. FILL is when the van reaches each one, in ms.
 const S=[[38,149,1],[48,86,1],[102,49,1],[90,100,0],[152,51,0],[134,86,0],[179,83,0],[214,71,0],[227,100,0],[74,131,0],[90,169,0],[128,149,0],[170,149,0],[152,177,0],[118,194,0],[74,206,1],[182,200,0],[211,171,0],[240,140,0],[288,131,1]],FILL=[2276,3074,3893,0,0,0,0,0,0,0,0,0,0,0,0,1432,0,0,0,6437],NAMES=[["Edinburgh", 158, 123, "big"], ["Leith", 192, 47, ""], ["Portobello", 280, 113, ""]],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $('.map g').innerHTML=NAMES.map(([t,x,y,c])=>'<text class="'+c+'" x="'+x+'" y="'+y+'">'+t+'</text>').join('')+S.map(([x,y])=>'<circle class="s" cx="'+x+'" cy="'+y+'" r="7"/>').join('')+(still?'':'<g class="van"><path d="M-13-9h17v15H-13zM5-4h5l5 5v5H5z" fill="#141414" stroke="#fff" stroke-width="1.5"/><circle cx="-7" cy="7" r="3" style="fill:#141414;stroke:#fff"/><circle cx="9" cy="7" r="3" style="fill:#141414;stroke:#fff"/><animateMotion dur="8s" repeatCount="indefinite" begin="indefinite" path="M163 134L74 206L38 149L48 86L102 49L288 131L163 134"/></g>');
 const C=all('.map .s'),van=$('animateMotion');
 const draw=()=>{const m=on($('.opts'))[0]==='1';$('.map').classList.toggle('u',m);if(m&&van)van.beginElement();C.forEach((c,i)=>{c.style.transitionDelay=(m&&!still?FILL[i]:0)+'ms';c.setAttribute('class',m||!S[i][2]?'s b':'s')});
 say(e,(m?'98.8%':'73.8%')+' of demand served',m?'A van refills the stations that run out.':'Some stations run out of bikes.')};radio($('.opts'),draw);return draw});
+// Market size: 60 users in 100 people, then brand shares among users, then the funnel of Brand C (red) against the leader (grey). Plays once.
+pg('market-size',(e,$)=>{const G=$('.opts'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,N=[$('.ppl'),$('.shr'),$('.fun')];
+N[0].innerHTML=Array.from({length:100},(_,k)=>{const x=8+k%20*16,y=14+Math.floor(k/20)*35;return'<path class="'+(k<60?'m':'o')+'" d="M'+(x-4)+' '+y+'a4 4 0 1 0 8 0a4 4 0 1 0-8 0M'+(x-6)+' '+(y+17)+'v-6q0-5 6-5t6 5v6z"/>'}).join('');
+const t=(x,y,a,s,c)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" class="'+(c||'')+'">'+s+'</text>',b=(x,y,w,h,c)=>'<rect class="'+c+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"/>';
+N[1].innerHTML=[['Brand A',40],['Brand B',30],['Brand C',15],['Others',15]].map(([l,v],i)=>{const y=8+i*46;return t(0,y+21,'start',l)+b(68,y,v*5,32,i===2?'m':i===3?'o':'k')+t(68+v*5+8,y+21,'start',v+'%','v')}).join('');
+N[2].innerHTML=[['Know it',95,85],['Tried it',72,30],['Use it most',40,15]].map(([l,a,c],i)=>{const y=6+i*62;return t(0,y+30,'start',l)+b(202-a*1.15,y,a*2.3,50,'o')+b(202-c*1.15,y+8,c*2.3,34,'m')+t(202,y+30,'middle',c+'%','w')}).join('');
+const X=[['<i class="kb"></i>Users <i class="kl"></i>Non-users','Incidence: 60%','60 in every 100 people use the product.'],['Share of users, by the brand they use most','Brand A leads with 40%','Brand C has only 15%. Why?'],['<i class="kb"></i>Brand C <i class="kl"></i>Brand A, the leader','The opportunity is trial','Only 35% of people who know Brand C have tried it. For Brand A, it is 76%.']];
+const draw=()=>{const k=+on(G)[0];N.forEach((x,i)=>x.toggleAttribute('hidden',i!==k));$('.key').innerHTML=X[k][0];say(e,X[k][1],X[k][2])};
+const go=n=>{[...G.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));draw();if(n<2)aiT=setTimeout(()=>go(n+1),3200)};
+radio(G,()=>{clearTimeout(aiT);draw()});return()=>{clearTimeout(aiT);still?draw():go(0)}});
 pg('factory',(e,$)=>{const g=$('.opts'),draw=()=>{const f=on(g)[0],i=f==='i';bars(e,[[i?100:66.9,i?149:100],[i?45.8:66.9,i?68:100]]);e.querySelectorAll('.bars i').forEach(x=>x.className=i?'r':'g');
 say(e,!f?'Orders are late':i?'The delays ease':'Not the bottleneck',!f?'Choose where to act first.':i?'Throughput rises 49.4% and cycle time falls 31.6%. Material stockouts were the cause.':(f==='w'?'Workers':'Machines')+' had enough capacity. They were waiting for material.')};radio(g,draw);return()=>{fresh(e);draw()}});
 pg('delayed-projects',(e,$,all)=>{// Task 1, then 2 and 3 side by side, then 4. A task that starts after a disruption takes longer. Crashing cuts 2 days.
