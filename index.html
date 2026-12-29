@@ -59,7 +59,7 @@ h3 a{text-decoration:none}.rows article:has(a){position:relative;padding-right:2
 .proj h1{outline:0}.proj .in{padding-top:8px}
 .back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:4px;color:var(--soft);font-size:15px}
 .fx{margin:16px 0 0}.fx>div,.kit>div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:5px 0;align-items:baseline}
-.fx dt{font-size:15px;color:var(--soft)}.fx dd{margin:0;font-weight:600}
+.top dd{font-weight:500}.top .ob{font-weight:400}.top ul{list-style:none;margin:0;padding:0}.top li{position:relative;padding-left:16px}.top li+li{margin-top:2px;}.top li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--red)}.top dd:not(.ob) li{font-weight:600}.fx dt{font-size:15px;color:var(--soft)}.fx dd{margin:0;font-weight:600}
 .vis{margin:24px 0 8px}.vis svg{width:100%;height:auto;display:block}.vis text{font:500 17px "Hanken Grotesk",Arial,sans-serif;fill:var(--ink)}.vis .small{margin-top:8px}
 .proj .rows p{color:var(--ink)}.proj .rows{border-bottom:0}
 .bars>div{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 52px;gap:2px 14px;align-items:center;padding:4px 0}
@@ -200,9 +200,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="pricing" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
 <h1 tabindex="-1">Pricing a new food product</h1>
-<p class="lead">A study to price a food company's new product and its existing range.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Find the right price for a new product and its pack sizes, given the competition.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Scoped the study</li><li>Designed the questionnaire</li><li>Built pricing scenarios</li></ul></dd></div><div><dt>Method</dt><dd>Choice-based conjoint</dd></div><div><dt>Client</dt><dd>Food company</dd></div></dl>
 <p class="key1"><span>Result</span><b>Price sensitivity, and the ideal price for a new pack size</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Scoping, study and questionnaire design, scenarios with the team</dd></div><div><dt>Method</dt><dd>Choice-based conjoint</dd></div><div><dt>Client</dt><dd>Food company</dd></div></dl>
 <section class="sim">
 <h2>Find the most profitable price</h2>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -231,8 +230,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="market-entry" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
 <h1 tabindex="-1">Entering a new regional market</h1>
-<p class="lead">Assessing demand for a vehicle maker in a new region of Indonesia.</p>
-<dl class="fx"><div><dt>My role</dt><dd>One of four project leads</dd></div><div><dt>Duration</dt><dd>3 to 4 months</dd></div><div><dt>Client</dt><dd>Vehicle maker</dd></div></dl>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Find out who would buy in a new region, and what could stop them.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Co-led the project</li><li>Managed contract to presentation</li><li>Assessed demand and barriers</li></ul></dd></div><div><dt>Duration</dt><dd>3 to 4 months</dd></div><div><dt>Client</dt><dd>Vehicle maker</dd></div></dl>
 <section class="sim">
 <h2>Who would buy here?</h2>
 <div class="opts five" role="group" aria-label="Chart"><button type="button" data-v="0" aria-pressed="true">Age</button><button type="button" data-v="1" aria-pressed="false">Budget</button><button type="button" data-v="2" aria-pressed="false">Brand</button><button type="button" data-v="3" aria-pressed="false">Model</button><button type="button" data-v="4" aria-pressed="false">Status</button></div>
@@ -250,9 +248,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="brand-growth" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
 <h1 tabindex="-1">Finding where a brand loses buyers</h1>
-<p class="lead">A household food brand wanted to know where it was losing buyers, and how to respond.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Find where a food brand loses buyers, and how to respond.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Analysed brand tracking data</li><li>Recommended bundles and new ads</li><li>Presented to the client</li></ul></dd></div><div><dt>Method</dt><dd>Brand tracking over several years</dd></div><div><dt>Client</dt><dd>Household food brand</dd></div></dl>
 <p class="key1"><span>Recommended</span><b>City-specific bundles and a new advertising direction</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Analysis, recommendations, client presentation</dd></div><div><dt>Method</dt><dd>Brand tracking over several years</dd></div><div><dt>Client</dt><dd>Household food brand</dd></div></dl>
 <section class="sim">
 <h2>Where does Brand A lose buyers?</h2>
 <div class="opts wrap" role="group" aria-label="Measure"><button type="button" data-v="0" aria-pressed="true">Awareness</button><button type="button" data-v="1" aria-pressed="false">Trial</button><button type="button" data-v="2" aria-pressed="false">Primary</button><button type="button" data-v="3" aria-pressed="false">Retention</button><button type="button" data-v="4" aria-pressed="false">Conversion</button></div>
@@ -274,8 +271,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="satisfaction" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
 <h1 tabindex="-1">Explaining drops in customer satisfaction</h1>
-<p class="lead">A monthly study for a telecom company, from national score to local cause.</p>
-<dl class="fx"><div><dt>My role</dt><dd>Monthly analysis and client report</dd></div><div><dt>Method</dt><dd>Root cause analysis</dd></div><div><dt>Client</dt><dd>Telecom company</dd></div></dl>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Explain why the satisfaction score drops, and what to address first.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Analysed results every month</li><li>Identified the root causes</li><li>Reported to the client</li></ul></dd></div><div><dt>Method</dt><dd>Root cause analysis</dd></div><div><dt>Client</dt><dd>Telecom company</dd></div></dl>
 <section class="sim">
 <h2>Where does the problem sit?</h2>
 <p class="lead">Select a cause to see the areas it affects.</p>
@@ -295,9 +291,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="faster-reporting" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
 <h1 tabindex="-1">Cutting reporting time from 3 days to 1</h1>
-<p class="lead">A monthly dashboard, rebuilt from manual Excel to automated R.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Deliver the monthly dashboard faster, with less manual work.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Rebuilt the process in R</li><li>Automated the dashboard</li><li>Added significance tests</li></ul></dd></div><div><dt>Tools</dt><dd>R, SQL</dd></div><div><dt>Setting</dt><dd>NielsenIQ</dd></div></dl>
 <p class="key1"><span>Result</span><b>Delivered in 1 day instead of 3</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Process redesign</dd></div><div><dt>Tools</dt><dd>R, SQL</dd></div><div><dt>Setting</dt><dd>NielsenIQ</dd></div></dl>
 <section class="sim">
 <h2>Run the monthly report</h2>
 <div class="bars"><div><span>Manual Excel</span><div><i class="g"></i></div><b></b></div><div><span>Automated in R</span><div><i class="r"></i></div><b></b></div></div>
@@ -315,9 +310,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="client-dashboard" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
 <h1 tabindex="-1">Building a self-service client dashboard</h1>
-<p class="lead">An interactive dashboard that replaced a legacy results file.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Let clients find survey results themselves.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Proposed the idea</li><li>Built the interactive tool</li><li>Reduced ad hoc requests</li></ul></dd></div><div><dt>Tools</dt><dd>Advanced Excel</dd></div><div><dt>Setting</dt><dd>NielsenIQ</dd></div></dl>
 <p class="key1"><span>Result</span><b>About 10 client users find results themselves</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Initiated and built the tool</dd></div><div><dt>Tools</dt><dd>Advanced Excel</dd></div><div><dt>Setting</dt><dd>NielsenIQ</dd></div></dl>
 <section class="sim">
 <h2>Try a dashboard</h2>
 <p class="lead">Pick a brand, a metric and a survey wave.</p>
@@ -339,9 +333,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="warehouses" hidden><div class="band"><div class="in">
 <a class="back" href="#projects">Master's projects</a>
 <h1 tabindex="-1">Planning warehouses for uncertain demand</h1>
-<p class="lead">A 10-year network plan, and the cost of making it resilient.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Plan a 10-year warehouse network that still works if demand is higher than expected.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Modelled the network</li><li>Tested uncertain demand</li><li>Compared cost and resilience</li></ul></dd></div><div><dt>Method</dt><dd>MILP optimisation, demand scenarios</dd></div><div><dt>Date</dt><dd>Jan to Feb 2026, MSc group project</dd></div></dl>
 <p class="key1"><span>Finding</span><b>Resilience takes 12 warehouses instead of 7, at 21% more cost</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Model development, with the group</dd></div><div><dt>Method</dt><dd>Optimisation under uncertainty</dd></div><div><dt>Date</dt><dd>Jan to Feb 2026, MSc group project</dd></div></dl>
 <section class="sim">
 <h2>How does the network grow over 10 years?</h2>
 <div class="opts" role="group" aria-label="Demand"><button type="button" data-v="0" aria-pressed="true">Set demand</button><button type="button" data-v="1" aria-pressed="false">Uncertain demand</button></div>
@@ -364,9 +357,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="cycle-scheme" hidden><div class="band"><div class="in">
 <a class="back" href="#projects">Master's projects</a>
 <h1 tabindex="-1">Planning a £3 million cycle hire network</h1>
-<p class="lead">A consulting-style plan for a new scheme in Edinburgh.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Plan a cycle hire network for Edinburgh that serves demand within a fixed budget.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Led the station model</li><li>Wrote the report</li><li>Presented the plan</li></ul></dd></div><div><dt>Tools</dt><dd>Python, FICO Xpress</dd></div><div><dt>Date</dt><dd>Oct to Nov 2025, MSc group project</dd></div></dl>
 <p class="key1"><span>Result</span><b>85 stations serve 98.8% of predicted demand when bikes are moved between them</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Led the station model, wrote the report, presented</dd></div><div><dt>Tools</dt><dd>Python, FICO Xpress</dd></div><div><dt>Date</dt><dd>Oct to Nov 2025, MSc group project</dd></div></dl>
 <section class="sim">
 <h2>Can everyone find a bike?</h2>
 <div class="opts" role="group" aria-label="Bikes"><button type="button" data-v="0" aria-pressed="true">Leave bikes</button><button type="button" data-v="1" aria-pressed="false">Move bikes</button></div>
@@ -386,9 +378,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="factory" hidden><div class="band"><div class="in">
 <a class="back" href="#projects">Master's projects</a>
 <h1 tabindex="-1">Finding a factory's real bottleneck</h1>
-<p class="lead">A simulated laptop factory was finishing its orders late.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Find out why a simulated laptop factory finishes its orders late.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Wrote the report</li><li>Recommended inventory changes</li></ul></dd></div><div><dt>Method</dt><dd>Simulation</dd></div><div><dt>Date</dt><dd>Mar to Apr 2026, MSc group project</dd></div></dl>
 <p class="key1"><span>Result in simulation</span><b>49.4% more output, 31.6% shorter cycle time</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Report author</dd></div><div><dt>Method</dt><dd>Simulation</dd></div><div><dt>Date</dt><dd>Mar to Apr 2026, MSc group project</dd></div></dl>
 <section class="sim">
 <h2>Which fix would you choose?</h2>
 <div class="opts" role="group" aria-label="Fix"><button type="button" data-v="w" aria-pressed="false">More workers</button><button type="button" data-v="m" aria-pressed="false">More machines</button><button type="button" data-v="i" aria-pressed="false">Better stock</button></div>
@@ -407,9 +398,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="delayed-projects" hidden><div class="band"><div class="in">
 <a class="back" href="#projects">Master's projects</a>
 <h1 tabindex="-1">Recovering delayed projects on a budget</h1>
-<p class="lead">Deciding where a limited recovery budget has the most effect.</p>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Decide where a limited recovery budget helps delayed projects most.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Built the optimisation model</li><li>Tested it on 499 scenarios</li><li>Improved the solution time</li></ul></dd></div><div><dt>Tools</dt><dd>Python, Gurobi</dd></div><div><dt>Date</dt><dd>2026</dd></div></dl>
 <p class="key1"><span>Result</span><b>Solution time cut by 13.4%, search effort by 52.3%</b></p>
-<dl class="fx"><div><dt>My role</dt><dd>Sole author, MSc dissertation</dd></div><div><dt>Tools</dt><dd>Python, Gurobi</dd></div><div><dt>Date</dt><dd>2026</dd></div></dl>
 <section class="sim">
 <h2>Recover the schedule</h2>
 <p class="lead">Tasks 2 and 3 run side by side after Task 1. Task 4 comes last.</p>
@@ -433,8 +423,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 <article class="proj" id="market-size" hidden><div class="band"><div class="in">
 <a class="back" href="#work">NielsenIQ projects</a>
 <h1 tabindex="-1">Sizing a market and its competition</h1>
-<p class="lead">How many people use the product, and where does a brand lose them?</p>
-<dl class="fx"><div><dt>My role</dt><dd>Helped design the study, analysed the data</dd></div><div><dt>Focus</dt><dd>Incidence, conversion, retention</dd></div><div><dt>Setting</dt><dd>NielsenIQ</dd></div></dl>
+<dl class="fx top"><div><dt>Objective</dt><dd class="ob"><ul><li>Measure how many people use the product, and find where a brand could grow.</li></ul></dd></div><div><dt>My role</dt><dd><ul><li>Designed the study</li><li>Analysed where buyers drop off</li><li>Recommended where to grow</li></ul></dd></div><div><dt>Focus</dt><dd>Incidence, conversion, retention</dd></div><div><dt>Setting</dt><dd>NielsenIQ</dd></div></dl>
 <section class="sim">
 <h2>From users to opportunity</h2>
 <div class="opts" role="group" aria-label="Steps"><button type="button" data-v="0" aria-pressed="true">Incidence</button><button type="button" data-v="1" aria-pressed="false">Competition</button><button type="button" data-v="2" aria-pressed="false">Opportunity</button></div>
@@ -447,7 +436,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);t
 </section>
 <div class="rows">
 <section class="r"><h3>Challenge</h3><p>The client wanted to know the incidence: the share of the general population who use the product.</p></section>
-<section class="r"><h3>Approach</h3><p>I helped design the study. In the analysis, I looked for the problem behind the numbers, such as weak conversion or retention.</p></section>
+<section class="r"><h3>Approach</h3><p>I worked on the study design with the team. In the analysis, I looked for the problem behind the numbers, such as weak conversion or retention, and where the brand could grow.</p></section>
 <section class="r"><h3>Why it matters</h3><p>Incidence shows how big the market could be. Conversion and retention show where a brand loses people.</p></section>
 </div>
 <div class="next"><p class="small">Next project</p><a href="#brand-growth">Finding where a brand loses buyers</a></div>
